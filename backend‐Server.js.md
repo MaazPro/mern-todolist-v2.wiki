@@ -6,8 +6,8 @@
 - Line 12: Middleware to enable CORS (Cross-Origin Resource Sharing).
 - Line 13 - 19: Middleware to configure CORS with specific options.
 - Line 21 - 26: Connecting to MongoDB database using mongoose.
-        - If connection is successful, log success message.
-        - If connection fails, log the error
+    - If connection is successful, log success message.
+    - If connection fails, log the error
 - Line 28: Adding routes to the Express application.
 - Line :
 - Line :
