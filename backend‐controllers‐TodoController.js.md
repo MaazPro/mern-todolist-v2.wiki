@@ -7,27 +7,12 @@
    - Creating a new todo in the database with the extracted text.
    - Logging success message and the newly created todo.
    - Sending the newly created todo as a response.
-- Line 19 - 25:
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 19 - 25:Function to handle POST request to update an existing todo
+   - Extracting the '_id' and 'text' fields from the request body
+   - Finding the todo by its id and updating its text
+- Line 27 - 33: Function to handle POST request to delete a todo.
+   - Extracting the '_id' field from the request body.
+   - Finding the todo by its id and deleting it
 
 ```javascript
 1 // This file defines how the data will be saved in db
