@@ -3,7 +3,11 @@
    - Fetch all todos from the database.
    - Send the fetched todos as a response.
 - Line 9 - 18: Function to handle POST request to save a new todo.
-- Line :
+   - Extracting the 'text' field from the request body.
+   - Creating a new todo in the database with the extracted text.
+   - Logging success message and the newly created todo.
+   - Sending the newly created todo as a response.
+- Line 19 - 25:
 - Line :
 - Line :
 - Line :
