@@ -1,3 +1,50 @@
+- Line 1 - 4: Resetting default margin and padding for all elements.
+- Line 5: Styling for the body
+- Line 6: Setting margin to 0.
+- Line 7:Common system fonts
+- Line 8: Improves font rendering on Webkit browsers.
+- Line 9: Improves font rendering on macOS. 
+- Line 14: Container styling.
+- Line 15: Maximum width of the container.
+- Line 16: Center the container horizontally.
+- Line 17: Padding on the sides of the container.
+- Line 20: Styling for heading level 1.
+- Line 21: Top margin for h1.
+- Line 22: Center align the text.
+- Line 25: Styling for a section with class "top".
+- Line 26: Top margin.
+- Line 27: Display as flex container.
+- Line 28: Spacing between flex items.
+- Line 29: Center align flex items horizontally.
+- Line 32: Styling for input elements
+- Line 33: No border.
+- Line 34: No outline.
+- Line 35: Width of the input.
+- Line 36: Padding inside the input.
+- Line 37: Bottom border with black color.
+- Line 40: Styling for elements with class "add".
+- Line 41:  Background color.
+- Line 42: Text color.
+- Line 43: Padding.
+- Line 44: Cursor on hover.
+- Line 47: Styling for todo items.
+- Line 48: Relative positioning.
+- Line 49: Top margin.
+- Line 50: Background color.
+- Line 51: Text color.
+- Line 52: Padding.
+- Line 53: Border radius.
+- Line 56: Styling for icons within todo items 
+- Line 57: Absolute positioning.
+- Line 58: Position from top.
+- Line 59: Center horizontally.
+- Line 60: Position from right.
+- Line 61: Display as flex container.
+- Line 62: Spacing between flex items.
+- Line 65: Styling for individual icons
+- Line 66: Cursor on hover 
+- Line 67: Font size
+
 ```css
 1 *{
 2  margin: 0;
