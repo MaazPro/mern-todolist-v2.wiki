@@ -24,37 +24,37 @@
 - Line :
 
 ```javascript
-// This file defines how the data will be saved in db
-const TodoModel = require('../models/TodoModel');
-
-module.exports.getTodo = async (req, res)=>{
-    const toDo = await TodoModel.find()
-    res.send(toDo)
-}
-
-module.exports.saveTodo = async (req, res)=>{
-    const {text} = await req.body
-    TodoModel
-    .create({text})
-    .then((data)=>{
-        console.log("Added Successfully...");
-        console.log(data);
-        res.send(data);
-    })
-}
-module.exports.updateToDo = async (req, res)=>{
-    const {_id, text} = await req.body
-    TodoModel
-    .findByIdAndUpdate(_id, {text})
-    .then(()=> res.send("Updated Successfully..."))
-    .catch((err) => console.log(err))
-}
-
-module.exports.deleteToDo = async (req, res)=>{
-    const {_id} = await req.body
-    TodoModel
-    .findByIdAndDelete(_id)
-    .then(()=> res.send("Deleted Successfully..."))
-    .catch((err) => console.log(err))
-}
+1 // This file defines how the data will be saved in db
+2 const TodoModel = require('../models/TodoModel');
+3
+4 module.exports.getTodo = async (req, res)=>{
+5    const toDo = await TodoModel.find()
+6    res.send(toDo)
+7 }
+8
+9 module.exports.saveTodo = async (req, res)=>{
+10    const {text} = await req.body
+11    TodoModel
+12    .create({text})
+13    .then((data)=>{
+14        console.log("Added Successfully...");
+15        console.log(data);
+16        res.send(data);
+17    })
+18 }
+19 module.exports.updateToDo = async (req, res)=>{
+20    const {_id, text} = await req.body
+21    TodoModel
+22    .findByIdAndUpdate(_id, {text})
+23    .then(()=> res.send("Updated Successfully..."))
+24    .catch((err) => console.log(err))
+25 }
+26
+27 module.exports.deleteToDo = async (req, res)=>{
+28    const {_id} = await req.body
+29    TodoModel
+30    .findByIdAndDelete(_id)
+31    .then(()=> res.send("Deleted Successfully..."))
+32    .catch((err) => console.log(err))
+33 }
 ```
