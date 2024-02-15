@@ -1,75 +1,20 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line : 
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Importing necessary dependencies from React.
+- Line 2: Importing the ToDo component.
+- Line 3: Importing functions for API handling.
+- Line 4:  Defining the main App component
+- Line 5: State for storing todos.
+- Line 6: State for input text.
+- Line 7:  State for input text.
+- Line 8: State for todo ID.
+- Line 9 - 11:useEffect hook to fetch all todos when component mounts
+- Line 12 - 16: Function to set update mode and populate input field with todo text
+- Line 17:  Rendering the component.
+- Line 22 - 27: Input field for adding todos.
+- Line 30 - 34: Button to add todo.
+- Line 35: Conditional rendering to show "Updating" text if isUpdating is true.
+- Line 37: Displaying the list of todos.
+- Line 50: Exporting the App component as the default export
+
 ```javascript
 1 import { useEffect, useState } from "react";
 2 import ToDo from "./components/ToDo";
