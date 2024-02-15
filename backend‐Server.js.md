@@ -1,12 +1,14 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1 - 4: Importing required modules.
+- Line 6: Loading environment variables from .env file.
+- Line 8: Creating an Express application instance.
+- Line 9: Setting the port to listen to, defaults to 5000 if no PORT is specified in the environment variables.
+- Line 11: Middleware to parse JSON bodies of requests.
+- Line 12: Middleware to enable CORS (Cross-Origin Resource Sharing).
+- Line 13 - 19: Middleware to configure CORS with specific options.
+- Line 21 - 26: Connecting to MongoDB database using mongoose.
+               - If connection is successful, log success message.
+               - If connection fails, log the error
+- Line 28: Adding routes to the Express application.
 - Line :
 - Line :
 - Line :
