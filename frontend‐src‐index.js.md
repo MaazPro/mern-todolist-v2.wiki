@@ -1,22 +1,9 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1- 2: Importing necessary modules from React
+- Line 3: Importing CSS file for styling.
+- Line 4: Importing the main component of the application.
+- Line 6: Creating a root React component.
+- Line 7 - 11: Rendering the main App component within a React StrictMode.
+
 ```javascript
 1 import React from 'react';
 2 import ReactDOM from 'react-dom/client';
