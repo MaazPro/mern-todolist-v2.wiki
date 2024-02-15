@@ -9,18 +9,7 @@
     - If connection is successful, log success message.
     - If connection fails, log the error
 - Line 28: Adding routes to the Express application.
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 30: Start listening for incoming requests on the specified port.
 
 ```javascript
 1 const express = require("express");
