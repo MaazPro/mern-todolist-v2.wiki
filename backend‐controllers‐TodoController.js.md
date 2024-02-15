@@ -1,6 +1,8 @@
-- Line 2:
-- Line 4 - 7:
-- Line :
+- Line 2: Importing the TodoModel from the models directory.
+- Line 4 - 7:Function to handle GET request to retrieve all todos.
+   - Fetch all todos from the database.
+   - Send the fetched todos as a response.
+- Line 9 - 18: Function to handle POST request to save a new todo.
 - Line :
 - Line :
 - Line :
