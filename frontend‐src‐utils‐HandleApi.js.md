@@ -1,45 +1,27 @@
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line : 
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
-- Line :
+- Line 1: Importing Axios for making HTTP requests.
+- Line 2: Setting Axios to send requests with credentials.
+- Line 3: Base URL for the API.
+- Line 5 - 13: Function to fetch all todos from the server.
+    - Making a GET request to the server to fetch todos.
+    - Destructuring 'data' from the response object.
+    - Logging fetched data.
+    -  Setting the fetched todos using the provided state setter function.
+    -  Handling errors.
+- Line 5 - 13: Function to add a new todo to the server
+    - Making a POST request to the server to add a new todo.
+    -  Sending the text as data in the request body.
+    - Handling the response data.
+    - Logging the response data.
+    - Clearing the input text field.
+    -  Refreshing the list of todos after addition
+    - Handling errors
+- Line 24 - 30: Function to delete a todo from the server.
+    -  Making a POST request to the server to delete a todo.
+    -  Sending the todo ID as data in the request body.
+    -  Handling the response data.
+    -  Refreshing the list of todos after deletion.
+    -  Handling errors
+- Line 42: Exporting the functions for external use.
 ```javascript
 1 import axios from 'axios';
 2 axios.defaults.withCredentials = true;
